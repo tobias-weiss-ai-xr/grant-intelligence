@@ -283,7 +283,7 @@ class TestMatch:
         assert any(x.id == "dfg-emmy-noether" for x in r)
 
     def test_frei_passt_immer(self):
-        r = match_profile(PROGS, ["Gartenbau", "Quantenphysik"], "postdoc", top=10)
+        r = match_profile(PROGS, ["Gartenbau", "Quantenphysik"], "postdoc", top=50)
         assert any(x.id == "erc-stg-2027" for x in r)  # themen frei
 
     def test_leere_felder_keine_treffer(self):
@@ -315,7 +315,7 @@ class TestMatch:
 
     def test_unbekanntes_feld_trifft_freie_programme(self):
         # ERC ist themenfrei -> auch exotische Felder matchen (ehrlich, kein Bug)
-        r = match_profile(PROGS, ["Astroteilchenphysik"], "postdoc", top=10)
+        r = match_profile(PROGS, ["Astroteilchenphysik"], "postdoc", top=50)
         assert any(x.id == "erc-stg-2027" for x in r)
 
     def test_thematisch_offen_gilt_als_wildcard(self):

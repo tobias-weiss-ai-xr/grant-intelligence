@@ -1,5 +1,5 @@
 {
-  "stand": "2026-09-01",
+  "stand": "2026-11-27",
   "quelleHinweis": "Kuratierter Katalog. status = verifiziert (live geprueft am standDatum) | laufend (keine Frist, rolling) | zu-pruefen (bekanntes Programm, Frist vor Nutzung gegen Portal pruefen). Keine rechtliche Bindung; fuer produktive Nutzung gegen offizielle Stellen pruefen.",
   "programme": [
     {
@@ -19,12 +19,12 @@
       "budget_min": null,
       "budget_max": 1500000,
       "dauerJahre": 5,
-      "frist": "2026-10-14",
+      "frist": null,
       "rolling": false,
-      "status": "verifiziert",
+      "status": "zu-pruefen",
       "quelle": "https://erc.europa.eu/apply-grant/starting-grants",
-      "standDatum": "2026-08-03",
-      "hinweis": "ERC Starting Grant. Bottom-up, exzellente Forschung. Alle Disziplinen. Rolling."
+      "standDatum": "2026-11-27",
+      "hinweis": "ERC Starting Grant 2027: Frist 14.10.2026 abgelaufen. Naechster Call (ERC-2028-StG) voraussichtlich Juli 2028."
     },
     {
       "id": "erc-adg-2027",
@@ -43,12 +43,12 @@
       "budget_min": null,
       "budget_max": 2500000,
       "dauerJahre": 5,
-      "frist": null,
+      "frist": "2027-08-26",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://erc.europa.eu/apply-grant/advanced-grants",
-      "standDatum": "2026-08-29",
-      "hinweis": "ERC Advanced Grant. Etablierte Forscherpersoenlichkeiten, alle Disziplinen. Frist 2026 (27.08.2026) abgelaufen – Datum des naechsten Calls gegen das ERC-Portal pruefen."
+      "standDatum": "2026-11-27",
+      "hinweis": "ERC Advanced Grant 2027: Oeffnung 27.05.2027, Frist 26.08.2027. Etablierte Forscherpersoenlichkeiten, alle Disziplinen. Budget 798 Mio. EUR, ca. 311 Grants."
     },
     {
       "id": "erc-syg-2027",
@@ -74,7 +74,7 @@
       "rolling": false,
       "status": "verifiziert",
       "quelle": "https://erc.europa.eu/apply-grant/synergy-grants",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "ERC Synergy Grant. 2-4 PIs, transdisziplinaere Grossprojekte. Rolling."
     },
     {
@@ -100,7 +100,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/sachbeihilfe",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "DFG Einzelprojektfoerderung. Alle Disziplinen, Bottom-up. Rolling."
     },
     {
@@ -119,12 +119,12 @@
       "budget_min": null,
       "budget_max": 1500000,
       "dauerJahre": 6,
-      "frist": "2026-10-01",
+      "frist": "2027-02-01",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/emmy-noether",
-      "standDatum": "2026-08-26",
-      "hinweis": "Stichtage 1.2. / 1.10.; naechster Stichtag vor Portalbesuch bestaetigen."
+      "standDatum": "2026-11-27",
+      "hinweis": "Stichtage 1.2. / 1.10.; naechster Stichtag 01.02.2027."
     },
     {
       "id": "dfg-heisenberg",
@@ -143,12 +143,12 @@
       "budget_min": null,
       "budget_max": 1200000,
       "dauerJahre": 5,
-      "frist": "2026-10-01",
+      "frist": "2027-02-01",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/heisenberg",
-      "standDatum": "2026-08-26",
-      "hinweis": "Stichtage 1.2. / 1.10.; fuer etablierte PostDocs/Professoren."
+      "standDatum": "2026-11-27",
+      "hinweis": "Stichtage 1.2. / 1.10.; naechster Stichtag 01.02.2027. Fuer etablierte PostDocs/Professoren."
     },
     {
       "id": "dfg-graduiertenkolleg",
@@ -173,7 +173,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/graduiertenkollegs",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Graduiertenkolleg: Antragsskizzen können jederzeit eingereicht werden (rolling). Infoveranstaltung 25. September 2026."
     },
     {
@@ -199,7 +199,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/sfb",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "SFB/Transregio: keine Einreichungsfrist (rolling). Skizze vorab einreichen. Bewilligungsausschuss tagt 24. November 2026."
     },
     {
@@ -228,7 +228,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.foerderinfo.bund.de/foerderinfo/de/home/home_node.html",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Bundesförderung KI-Verbünde; thematisch fokussiert auf Digital/KI."
     },
     {
@@ -258,7 +258,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.foerderinfo.bund.de/foerderinfo/de/home/home_node.html",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Bundesprogramm Energieforschung; thematisch fokussiert."
     },
     {
@@ -288,7 +288,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.foerderinfo.bund.de/foerderinfo/de/home/home_node.html",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Bundesprogramm Gesundheitsforschung; thematisch fokussiert."
     },
     {
@@ -315,7 +315,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://wissenschaft.hessen.de/forschen/landesprogramm-loewe",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "LOEWE-Foerderlinien 2026: Zentren (bis 5 Mio. EUR/Jahr, Linie 1), Schwerpunkte (Linie 2), Spitzen-/Start-Professuren (Linien 4a/b). Stichtage je Runde via Landesportal bestaetigen."
     },
     {
@@ -336,12 +336,12 @@
       "budget_min": null,
       "budget_max": 250000,
       "dauerJahre": 2,
-      "frist": "2026-10-15",
+      "frist": null,
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.volkswagenstiftung.de/en/funding/our-funding-portfolio",
-      "standDatum": "2026-08-26",
-      "hinweis": "Zweimal jährl. Antragsrunden; themenoffen; explorative Forschung."
+      "standDatum": "2026-11-27",
+      "hinweis": "VolkswagenStiftung Pioniervorhaben: naechste Antragsrunde voraussichtlich April 2027. Themenoffen, explorative Forschung."
     },
     {
       "id": "dbu-umwelt",
@@ -368,7 +368,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dbu.de/foerderung",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Deutsche Bundesstiftung Umwelt; thematisch fokussiert auf Umwelt."
     },
     {
@@ -392,12 +392,12 @@
       "budget_min": null,
       "budget_max": 500000,
       "dauerJahre": 3,
-      "frist": "2026-10-01",
+      "frist": "2027-02-01",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.krebshilfe.de/forschen",
-      "standDatum": "2026-08-26",
-      "hinweis": "Festfristen: 1.10., 1.2., 1.5., 1.8.; thematisch Onkologie."
+      "standDatum": "2026-11-27",
+      "hinweis": "Festfristen: 1.2., 1.5., 1.8., 1.10.; naechste Frist 01.02.2027. Zusaetzlich: 14. Ausschreibung Translational Oncology (LOI 09.12.2026, Skizze 04.02.2027, Vollantrag 07.07.2027)."
     },
     {
       "id": "carl-zeiss-technik",
@@ -420,12 +420,12 @@
       "budget_min": null,
       "budget_max": 400000,
       "dauerJahre": 3,
-      "frist": "2026-11-15",
+      "frist": null,
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.carl-zeiss-stiftung.de",
-      "standDatum": "2026-08-03",
-      "hinweis": "Thematisch fokussiert auf Technik/Ingenieurwissenschaften."
+      "standDatum": "2026-11-27",
+      "hinweis": "Carl-Zeiss-Stiftung: CZS Nexus 2027 (Frist 15.10.2026 abgelaufen) und CZS Fokus 2027 (Fristen Sep-Nov 2026 abgelaufen). Naechste Calls 2027 ueber CZS-Portal pruefen."
     },
     {
       "id": "humboldt-prof",
@@ -448,7 +448,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/alexander-von-humboldt-professorship",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; für international herausragende Professor*innen; themenoffen."
     },
     {
@@ -477,7 +477,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.aif.de",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; angewandte Forschung mit Industrie; thematisch Technik/Digital."
     },
     {
@@ -506,7 +506,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.zim.de",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; KMU-Partnerschaften; thematisch Digital/Technik/Nachhaltigkeit."
     },
     {
@@ -529,12 +529,12 @@
       "budget_min": null,
       "budget_max": 500000,
       "dauerJahre": 4,
-      "frist": "2026-09-10",
+      "frist": null,
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.cost.eu",
-      "standDatum": "2026-08-03",
-      "hinweis": "Netzwerk-Förderung; zwei Antragsrunden; themenoffen."
+      "standDatum": "2026-11-27",
+      "hinweis": "COST Open Call 2026 (OC-2026-1) war 31. Juli – 28. Oktober 2026. Naechster Open Call (OC-2027) wird rechtzeitig veroeffentlicht."
     },
     {
       "id": "eu-horizon-climate",
@@ -558,12 +558,12 @@
       "budget_min": 1000000,
       "budget_max": 15000000,
       "dauerJahre": 4,
-      "frist": "2026-10-20",
+      "frist": "2027-03-04",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-03",
-      "hinweis": "Horizon Europe Cluster 5 (Klima/Energie); internationale Konsortien."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 5 (Klima/Energie) 2027: HORIZON-CL5-2027-01-D1-11 (Africa-EU CO-FUND) Oeffnung 17.11.2026, Frist 04.03.2027. Renewable Energy Valleys in Africa Oeffnung 03.12.2026. Internationale Konsortien."
     },
     {
       "id": "eu-horizon-digital",
@@ -587,12 +587,12 @@
       "budget_min": 1000000,
       "budget_max": 20000000,
       "dauerJahre": 4,
-      "frist": "2026-11-08",
+      "frist": "2027-02-16",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-03",
-      "hinweis": "Horizon Europe Cluster 4 (Digital); internationale Konsortien."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 4 (Digital) 2027: HORIZON-BRIDGING-2027-01 Oeffnung 20.10.2026, Frist 16.02.2027. HORIZON-CL4-2027-05-DIGITALEMERGING-03 Oeffnung 17.11.2026, Frist 18.03.2027. Internationale Konsortien."
     },
     {
       "id": "daad-stipendium",
@@ -616,7 +616,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.daad.de",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Forschungsaufenthalte im Ausland; themenoffen; für Promovierende/PostDocs."
     },
     {
@@ -639,7 +639,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.studienstiftung.de",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; für herausragende Studierende; themenoffen."
     },
     {
@@ -670,7 +670,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.foerderinfo.bund.de/foerderinfo/de/home/home_node.html",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Forschungsdaten-Management für Bibliotheken/HRZ; thematisch fokussiert."
     },
     {
@@ -700,7 +700,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.foerderinfo.bund.de/foerderinfo/de/home/home_node.html",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Digitale Service-Infrastruktur; für Bibliotheken, HRZ, Verwaltung."
     },
     {
@@ -730,7 +730,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/infrastruktur/lis/lis-foerderangebote/forschungsdaten",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; FDM-Infrastruktur und Services für Bibliotheken/HRZ."
     },
     {
@@ -755,12 +755,12 @@
       "budget_min": null,
       "budget_max": 300000,
       "dauerJahre": 3,
-      "frist": "2026-10-15",
+      "frist": "2027-02-15",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/infrastruktur/lis/lis-foerderangebote/digitalisierung-erschliessung",
-      "standDatum": "2026-08-26",
-      "hinweis": "FDM, Open Access, digitale Dienste; für Universitätsbibliotheken."
+      "standDatum": "2026-11-27",
+      "hinweis": "DFG LIS: FID-Antragsrunde (verbindliche Absichtserklaerung 15.02.2027, Vollantrag 15.04.2027). E-Research-Technologien: rolling."
     },
     {
       "id": "hrz-it-infra",
@@ -784,12 +784,12 @@
       "budget_min": null,
       "budget_max": 800000,
       "dauerJahre": 4,
-      "frist": "2026-11-01",
+      "frist": null,
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/infrastruktur/wgi/foerderangebote/forschungsgrossgeraete",
-      "standDatum": "2026-08-26",
-      "hinweis": "IT-Infrastruktur, HPC, Cloud-Services; für HRZ und zentrale IT."
+      "standDatum": "2026-11-27",
+      "hinweis": "DFG IT-Infrastruktur/Grossgeraete: naechste Antragsrunde ueber DFG-Portal pruefen. IT-Infrastruktur, HPC, Cloud-Services fuer HRZ."
     },
     {
       "id": "eu-open-science",
@@ -815,12 +815,12 @@
       "budget_min": 1000000,
       "budget_max": 8000000,
       "dauerJahre": 4,
-      "frist": "2026-10-20",
+      "frist": "2027-06-15",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-03",
-      "hinweis": "Open Science Cloud, Repositorien; internationale Konsortien; UB/HRZ."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe INFRAEOSC 2027 (HORIZON-INFRA-2027-01-EOSC): Oeffnung 09.03.2027, Frist 15.06.2027. 48 Mio. EUR fuer EOSC Federation und Knowledge Valorisation."
     },
     {
       "id": "loewe-verwaltung",
@@ -848,7 +848,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://wissenschaft.hessen.de/forschen/landesprogramm-loewe",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Verwaltungsinnovation, Service-Design; für zentrale Verwaltung/Service."
     },
     {
@@ -877,7 +877,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.aif.de",
-      "standDatum": "2026-08-03",
+      "standDatum": "2026-11-27",
       "hinweis": "Rolling; angewandte IT-Projekte für Verwaltung; KMU/Institutionen."
     },
     {
@@ -900,7 +900,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.deutschlandstipendium.de",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Bundesprogramm, 300 EUR/Monat. Bewerbung ueber die Hochschule, nicht direkt."
     },
     {
@@ -923,7 +923,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.cusanuswerk.de",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Katholisch. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr zzgl. Studiengebuehren."
     },
     {
@@ -946,7 +946,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.evstudienwerk.de",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Evangelisch. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -969,7 +969,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.fes.de/studienfoerderung",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "SPD-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -992,7 +992,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.boell.de/stipendien",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Gruene-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1015,7 +1015,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.kas.de/web/begabtenfoerderung-und-kultur/home",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "CDU-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1038,7 +1038,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.rosalux.de/stiftung/studienwerk/stipendien",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Die Linke-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1061,7 +1061,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.hss.de/stipendium/",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "CSU-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1084,7 +1084,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.freiheit.org/studienfoerderung",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "FDP-nah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1107,7 +1107,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.sdw.org/bewerbung",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Wirtschaftsnah. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1130,7 +1130,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.avicenna-studienwerk.de/",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Muslimisch. BA + MA + PhD. Grundstipendium 744-8928 EUR/Jahr."
     },
     {
@@ -1150,7 +1150,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.daad.de/de/studieren-und-forschen-in-deutschland/foerdermoeglichkeiten/stipendien-datenbank/",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "DAAD-Stipendien fuer Auslandssemester/-studium."
     },
     {
@@ -1170,7 +1170,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://ec.europa.eu/programmes/erasmus-plus",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "EU-Mobilitaetsprogramm. Fristen ueber die Heimat-Hochschule."
     },
     {
@@ -1192,7 +1192,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/graduiertenkollegs",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "IRTG sind ein Typ des Graduiertenkollegs mit internationaler Bilateral-Kooperation (deutsche + auslaendische Partneruni). Details via DFG-GRK-Seite pruefen."
     },
     {
@@ -1212,7 +1212,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "EU-Doktoranden-Netzwerke. 3 Jahre, internationale Mobilitaet verpflichtend."
     },
     {
@@ -1233,7 +1233,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "EU-kofinanzierte Programme. PhD + Postdoc."
     },
     {
@@ -1254,7 +1254,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.studienstiftung.de/max-weber-programm",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Bayern: Hochbegabtenfoerderung, verwaltet durch Studienstiftung."
     },
     {
@@ -1275,12 +1275,12 @@
       "rolle": [
         "lead"
       ],
-      "frist": "2026-09-01",
+      "frist": "2027-05-25",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.gerda-henkel-stiftung.de/foerderung",
-      "standDatum": "2026-08-12",
-      "hinweis": "Stichtage: 01.03. und 01.09."
+      "standDatum": "2026-11-27",
+      "hinweis": "Stichtage: 01.03. und 01.09. Naechste Frist fuer Forschungsstipendien: 25. Mai 2027."
     },
     {
       "id": "fritz-thyssen",
@@ -1301,7 +1301,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.fritz-thyssen-stiftung.de/foerderung",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Interdisziplinaer. Stichtage: 01.02. und 01.10."
     },
     {
@@ -1325,7 +1325,7 @@
       "rolling": false,
       "status": "verifiziert",
       "quelle": "https://erc.europa.eu/apply-grant/consolidator-grant",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "ERC Consolidator Grant 2027. Opening 24. September 2026, Deadline 12. Januar 2027. 7-12 Jahre nach Promotion."
     },
     {
@@ -1347,12 +1347,12 @@
       "budget_min": null,
       "budget_max": 150000,
       "dauerJahre": 1,
-      "frist": "2026-09-17",
+      "frist": "2027-03-10",
       "rolling": false,
       "status": "verifiziert",
       "quelle": "https://erc.europa.eu/apply-grant/proof-concept",
-      "standDatum": "2026-08-26",
-      "hinweis": "Nur fuer aktive ERC-Geförderte. ERC-2026-PoC: Frist 17. September 2026. Zwei Cut-off-Termine pro Jahr."
+      "standDatum": "2026-11-27",
+      "hinweis": "ERC-2027-PoC: Zwei Cut-off-Termine: 10. Maerz 2027 und 16. September 2027. Nur fuer aktive ERC-Gefoerderte. 150.000 EUR ueber 18 Monate. Oeffnung 12. November 2026."
     },
     {
       "id": "dfg-walter-benjamin",
@@ -1374,7 +1374,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.dfg.de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/walter-benjamin",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "DFG-Forschungsstipendium fuer Postdocs, Rueckkehr/Neueinstieg. Rolling-Bewerbung via elan-Portal."
     },
     {
@@ -1398,7 +1398,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/reinhart-koselleck-projekte",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "High-risk/High-gain fuer erfahrene Forscher. Bis 1,25 Mio EUR, 5 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1423,7 +1423,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/forschungsgruppen",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Kooperative Forschungsgruppen, bis 6 Mitglieder, 5 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1450,7 +1450,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/schwerpunktprogramme",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Thematische Prioritaetsprogramme. Ausschreibungsgebunden. Alle Karrierestufen. Stichtage: 1.2./1.10."
     },
     {
@@ -1476,7 +1476,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/kolleg-forschungsgruppen",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Interdisziplinaere Gruppen mit Nachwuchsfokus, 4 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1501,7 +1501,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/klinische-forschungsgruppen",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Klinische Forschung, translationale Projekte, 4 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1526,7 +1526,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/einzelfoerderung/wissenschaftliche-netzwerke",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Wissenschaftlicher Ideenaustausch via Netzwerke, 3 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1551,7 +1551,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/koordinierte-programme/forschungsimpulse",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Schnelle Reaktion auf neue/emergierende Themen, 3 Jahre. Stichtage: 1.2./1.10."
     },
     {
@@ -1570,12 +1570,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": 2,
-      "frist": "2026-09-09",
+      "frist": "2027-09-08",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
-      "standDatum": "2026-08-12",
-      "hinweis": "European + Global Postdoc-Fellowships. Max 8 Jahre nach Promotion. Alle Disziplinen. Frist: 9. Sep 2026."
+      "standDatum": "2026-11-27",
+      "hinweis": "MSCA Postdoctoral Fellowships 2027 (HORIZON-MSCA-2027-PF-01): Oeffnung 07.04.2027, Frist 08.09.2027 (TBC). European + Global Fellowships. Max 8 Jahre nach Promotion. Budget: 459 Mio. EUR."
     },
     {
       "id": "eu-horizon-health",
@@ -1599,12 +1599,12 @@
       "budget_min": 1000000,
       "budget_max": 15000000,
       "dauerJahre": 4,
-      "frist": "2026-10-20",
+      "frist": "2027-02-17",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-12",
-      "hinweis": "Horizon Europe Cluster 1 (Gesundheit). Internationale Konsortien."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 1 (Gesundheit) 2027: HORIZON-HLTH-2027-01 veroeffentlicht 29.10.2026, Frist 17.02.2027. Themen u.a. Disabilities, Exposome, NCDs, Antivirals, Clinical Trials. Internationale Konsortien."
     },
     {
       "id": "eu-horizon-culture",
@@ -1629,12 +1629,12 @@
       "budget_min": 1000000,
       "budget_max": 10000000,
       "dauerJahre": 4,
-      "frist": "2026-10-20",
+      "frist": "2027-05-04",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-12",
-      "hinweis": "Horizon Europe Cluster 2 (Kultur, Kreativitaet, Inklusive Gesellschaft). Internationale Konsortien."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 2 (Kultur/Gesellschaft) 2027: HORIZON-CL2-2027-02-TWO-STAGE Oeffnung 02.03.2027, Stage-1-Frist 04.05.2027. HORIZON-CL2-2027-01 Oeffnung 13.05.2027, Frist 23.09.2027. Internationale Konsortien."
     },
     {
       "id": "eu-horizon-security",
@@ -1658,12 +1658,12 @@
       "budget_min": 1000000,
       "budget_max": 10000000,
       "dauerJahre": 4,
-      "frist": "2026-10-20",
+      "frist": "2027-09-15",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://ec.europa.eu/info/funding-tenders",
-      "standDatum": "2026-08-12",
-      "hinweis": "Horizon Europe Cluster 3 (Zivile Sicherheit fuer Gesellschaft). Internationale Konsortien."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 3 (Zivile Sicherheit) 2027: HORIZON-CL3-2027-02-CS-ECCC (Cybersecurity) Oeffnung 02.03.2027, Frist 15.09.2027. HORIZON-CL3-2027-01 Oeffnung 05.05.2027, Frist 04.11.2027. Internationale Konsortien."
     },
     {
       "id": "humboldt-forschungsstipendium",
@@ -1687,7 +1687,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.humboldt-foundation.de/bewerben/foerderprogramme/humboldt-forschungsstipendium",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Internationales Forschungsstipendium (Inbound/Outbound). 6-24 Monate. Alle Disziplinen. Rolling Bewerbung."
     },
     {
@@ -1715,7 +1715,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://bosch-stiftung.de/foerderung",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Gesundheit, Bildung, Gesellschaft, Globale Fragen. Ausschreibungsgebunden."
     },
     {
@@ -1740,7 +1740,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.mkw.nrw/",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Landesfoerderung NRW. Forschungsinfrastruktur, Nachwuchs, Transfer. Ausschreibungsgebunden."
     },
     {
@@ -1770,7 +1770,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.stmwk.bayern.de/wissenschaftler/hightech-agenda-bayern.html",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "5,5 Mrd EUR Staatsinvestition in KI, Digital, Luftfahrt, Life Sciences. Professuren, Forschungszentren. Ausschreibungsgebunden."
     },
     {
@@ -1795,7 +1795,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.nsf.gov/funding",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "US National Science Foundation. Deutsche Forscher als internationale Kooperationspartner. Alle Disziplinen. Ausschreibungsgebunden."
     },
     {
@@ -1822,7 +1822,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://grants.nih.gov",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "US National Institutes of Health. Weltgroesste biomedizinische Foerderung. Deutsche Kooperationspartner. Ausschreibungsgebunden."
     },
     {
@@ -1848,7 +1848,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.ukri.org/apply-for-funding/",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "UK Research and Innovation. Post-Brexit bilaterale Abkommen DE-UK. Lead und Partner moeglich. Ausschreibungsgebunden."
     },
     {
@@ -1874,7 +1874,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://www.snf.ch/en/ORgUpoSFePiH6QCp/page/get-a-grant",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "DACH-Kooperation Schweiz (SNSF) und Oesterreich (FWF). Strukturelle Anbindung an DFG. Lead und Partner moeglich. Ausschreibungsgebunden."
     },
     {
@@ -1903,7 +1903,7 @@
       "rolling": false,
       "status": "laufend",
       "quelle": "https://wellcome.org/research-funding",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Wellcome Trust (UK). Globale Gesundheitsforschung. Internationale Programme. Deutsche Forscher koennen fuehren. Ausschreibungsgebunden."
     },
     {
@@ -1928,12 +1928,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": null,
-      "frist": "2026-09-07",
+      "frist": "2027-02-22",
       "rolling": false,
       "status": "verifiziert",
       "quelle": "https://www.evitahpc.eu/public-calls/",
-      "standDatum": "2026-08-12",
-      "hinweis": "EVITA (EuroHPC Virtual Training Academy): Cascade Funding fuer modulare HPC-Trainingsmaterialien. Publikation 16.06.2026, Deadline 07.09.2026, Ergebnisse Nov 2026. Funding pro Modul; Details im Call Document."
+      "standDatum": "2026-11-27",
+      "hinweis": "EVITA (EuroHPC Virtual Training Academy): Cascade Funding fuer modulare HPC-Trainingsmaterialien. 2. Call: Oeffnung 30.11.2026, Frist 22.02.2027, Ergebnisse 03.05.2027."
     },
     {
       "id": "evita-hpc-external-reviewers",
@@ -1954,12 +1954,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": null,
-      "frist": null,
+      "frist": "2027-01-11",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.evitahpc.eu/public-calls/",
-      "standDatum": "2026-08-12",
-      "hinweis": "EVITA sucht unabhaengige externe Gutachter:innen fuer die Evaluierung der Cascade-Funding-Antraege (Trainingsmaterialien). Publikation 16.06.2026; Fristen im Call Document pruefen."
+      "standDatum": "2026-11-27",
+      "hinweis": "EVITA sucht unabhaengige externe Gutachter:innen fuer die Evaluierung der Cascade-Funding-Antraege. Frist 11.01.2027."
     },
     {
       "id": "eurohpc-access-calls",
@@ -1988,7 +1988,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-calls_en",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "Zugang zu EuroHPC-Supercomputern und AI Factories fuer Forschung/Industrie. Wiederkehrende Access Calls (Benchmark-/Regular-/Extreme-Scale-Access); Fristen im Portal pruefen. Kein Geldtransfer, sondern Rechenzeit."
     },
     {
@@ -2017,7 +2017,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.eurohpc-ju.europa.eu/research-innovation/research-innovation-calls_en",
-      "standDatum": "2026-08-12",
+      "standDatum": "2026-11-27",
       "hinweis": "EuroHPC-Forschungs- und Innovationsausschreibungen (inkl. Quantencomputing). Fristen im Portal pruefen; internationale Konsortien ueblich."
     },
     {
@@ -2044,12 +2044,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": 3,
-      "frist": null,
+      "frist": "2027-06-15",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://eosc.eu/calls-grants/",
-      "standDatum": "2026-08-12",
-      "hinweis": "Destination 'Enabling an operational, open and FAIR EOSC ecosystem' im Horizon-Europe-Arbeitsprogramm Research Infrastructures. Calls fuer FAIR-Daten, EOSC-Nodes, Trainings; Fristen im EU Funding & Tenders Portal pruefen."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe INFRAEOSC 2027 (HORIZON-INFRA-2027-01-EOSC): Oeffnung 09.03.2027, Frist 15.06.2027. 48 Mio. EUR fuer EOSC Federation und Knowledge Valorisation. Calls fuer FAIR-Daten, EOSC-Nodes, Trainings."
     },
     {
       "id": "embo-fellowships",
@@ -2076,7 +2076,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.embo.org/funding",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "EMBO (European Molecular Biology Organization). Fellowships für Postdocs, Young Investigator Programme. Deutsche Forscher können führen oder Partner sein. Lebenswissenschaften, Molekularbiologie. Rolling."
     },
     {
@@ -2101,7 +2101,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.hfsp.org/funding",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "HFSP (Human Frontier Science Program). Internationale Postdoc-Fellowships und Research Grants. Lebenswissenschaften, interdisziplinär. Deutsche Forscher können PI sein. Ausschreibungsgebunden."
     },
     {
@@ -2127,7 +2127,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.gatesfoundation.org/about/committed-grants",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Bill & Melinda Gates Foundation. Globale Gesundheit, Entwicklung. Grand Challenges Calls. Deutsche Forscher als Partner möglich. Ausschreibungsgebunden."
     },
     {
@@ -2154,7 +2154,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.rockefellerfoundation.org/grants/",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Rockefeller Foundation. Gesundheit, Klima, Resilienz. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2181,7 +2181,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://sloan.org/grants",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Alfred P. Sloan Foundation. STEM-Forschung, Informatik, KI, Computational Science. Deutsche Forscher können Partner sein. Ausschreibungsgebunden."
     },
     {
@@ -2205,7 +2205,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://kavlifoundation.org/",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Kavli Foundation. Astrophysik, Nanowissenschaft, Neurowissenschaft. Institute-Programme, Kavli-Preise. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2230,7 +2230,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.templeton.org/grants",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "John Templeton Foundation. Wissenschaft, Philosophie, grosse Fragen. Interdisziplinär. Deutsche Forscher können PI oder Partner sein. Ausschreibungsgebunden."
     },
     {
@@ -2256,7 +2256,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.hhmi.org/programs",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Howard Hughes Medical Institute (HHMI). Biomedizin, Life Sciences. International Scholars Programme. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2282,7 +2282,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.moore.org/grants",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Gordon and Betty Moore Foundation. Umwelt, Konservierung, Life Sciences, Halbleiter. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2308,7 +2308,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.leverhulme.ac.uk/grants",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Leverhulme Trust (UK). Alle Disziplinen. Research Fellowships, Project Grants. Deutsche Forscher können Partner sein. Rolling."
     },
     {
@@ -2333,7 +2333,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://royalsociety.org/grants/",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "Royal Society (UK). Naturwissenschaften, Mathematik, Ingenieurwissenschaften. Fellowships, Research Grants. Deutsche Forscher als Partner. Rolling."
     },
     {
@@ -2358,7 +2358,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.jsps.go.jp/english/e-fellow/",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "JSPS (Japan Society for the Promotion of Science). Internationale Fellowships, Postdoc-Programme. Deutsche Forscher als Partner in Japan. Rolling."
     },
     {
@@ -2382,7 +2382,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.arc.gov.au/funding-research",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Australian Research Council (ARC). Discovery Projects, Linkage Projects. Deutsche Forscher als internationale Partner. Ausschreibungsgebunden."
     },
     {
@@ -2408,7 +2408,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://cihr-irsc.gc.ca/e/193.html",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "CIHR (Canadian Institutes of Health Research). Biomedizin, Gesundheitsforschung. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2432,7 +2432,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.nserc-crsng.gc.ca/index_eng.asp",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "NSERC (Natural Sciences and Engineering Research Council of Canada). Naturwissenschaften, Ingenieurwissenschaften. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2458,7 +2458,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.who.int/teams/control-of-neglected-tropical-diseases",
-      "standDatum": "2026-08-20",
+      "standDatum": "2026-11-27",
       "hinweis": "WHO/TDR (UN Special Programme for Tropical Disease Research). Tropenkrankheiten, vernachlässigte Krankheiten. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2486,7 +2486,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.unesco.org/en/fellowships",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "UNESCO. Bildung, Kultur, Wissenschaft, Welterbe. Deutsche Forscher als Partner. Ausschreibungsgebunden."
     },
     {
@@ -2507,12 +2507,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": 5,
-      "frist": "2026-09-02",
+      "frist": null,
       "rolling": false,
-      "status": "verifiziert",
+      "status": "zu-pruefen",
       "quelle": "https://erc.europa.eu/apply-grant/erc-plus-grant",
-      "standDatum": "2026-08-26",
-      "hinweis": "ERC Plus Grant: Für herausragende Forschende mit Vision für transformative Forschung jenseits bestehender ERC-Programme. Frist 2. September 2026."
+      "standDatum": "2026-11-27",
+      "hinweis": "ERC Plus Grant 2026: Frist 01.09.2026 abgelaufen. Naechster Call (ERC-2027-PLUS) Oeffnung 01.06.2027, Frist 01.09.2027. Siehe Eintrag erc-plus-2027."
     },
     {
       "id": "eu-eic-pathfinder",
@@ -2533,12 +2533,12 @@
       "budget_min": null,
       "budget_max": 4000000,
       "dauerJahre": 4,
-      "frist": "2026-10-28",
+      "frist": "2027-02-25",
       "rolling": false,
       "status": "verifiziert",
       "quelle": "https://eic.ec.europa.eu/eic-pathfinder",
-      "standDatum": "2026-08-26",
-      "hinweis": "EIC Pathfinder Challenges: Förderung für tiefgreifende wissenschaftliche Durchbrüche. Frist 28. Oktober 2026. Pathfinder Open war am 12. Mai 2026 (abgelaufen)."
+      "standDatum": "2026-11-27",
+      "hinweis": "EIC Pathfinder 2027: Open Stage 1 Frist 25.02.2027, Stage 2 Frist 16.09.2027. Challenges Frist 29.09.2027. 166 Mio. EUR Budget (Open)."
     },
     {
       "id": "eu-eic-accelerator",
@@ -2561,7 +2561,7 @@
       "rolling": true,
       "status": "verifiziert",
       "quelle": "https://eic.ec.europa.eu/eic-accelerator",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "EIC Accelerator: Förderung für SMEs/Startups mit bahnbrechenden Innovationen. Rolling cut-off-Termine, Work Programme 2026 veröffentlicht am 17. Juni 2026."
     },
     {
@@ -2583,12 +2583,12 @@
       "budget_min": null,
       "budget_max": null,
       "dauerJahre": 4,
-      "frist": null,
+      "frist": "2027-04-13",
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges",
-      "standDatum": "2026-08-26",
-      "hinweis": "Horizon Europe MSCA Staff Exchanges: kurzzeitiger Personalaustausch in internationalen Konsortien (2-12 Monate, zweite Wege). Aktuelle call-frist via Funding & Tenders Portal pruefen."
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe MSCA Staff Exchanges 2027 (HORIZON-MSCA-2027-SE-01-01): Oeffnung 15.12.2026, Frist 13.04.2027. Kurzzeitiger Personalaustausch in internationalen Konsortien (2-12 Monate). Budget 95,15 Mio. EUR."
     },
     {
       "id": "humboldt-feodor-lynen",
@@ -2610,7 +2610,7 @@
       "rolling": true,
       "status": "laufend",
       "quelle": "https://www.humboldt-foundation.de/bewerben/foerderprogramme/feodor-lynen-forschungsstipendium",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "Feodor Lynen-Forschungsstipendium der AvH: Fuer deutsche Postdocs und erfahrene Forschende (Forschungsvorhaben im Ausland). 6-24 Monate, Rolling Bewerbung."
     },
     {
@@ -2636,7 +2636,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/inter-foerdermassnahmen/aufbau-internationaler-kooperationen",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "DFG-Foerdermassnahme zum Aufbau internationaler Kooperationen (Vorbereitung gemeinsamer Projekte, ANR/Partnerlaender). Stichtage via DFG-Portal bestaetigen."
     },
     {
@@ -2661,7 +2661,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.dfg.de/de/foerderung/foerdermoeglichkeiten/programme/inter-foerdermassnahmen/int-wiss-veranstaltungen",
-      "standDatum": "2026-08-26",
+      "standDatum": "2026-11-27",
       "hinweis": "DFG-Foerderung internationaler wissenschaftlicher Veranstaltungen (Konferenzen, Workshops im Aus-/Inland). Antraege fortlaufend; Vorlaufzeiten beachten."
     },
     {
@@ -2685,7 +2685,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://anr.fr/appels-a-projets/",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "ANR (Agence Nationale de la Recherche) Chair-Programm fuer internationale herausragende Forscher. Frist am 1.12.2026 pruefen."
     },
     {
@@ -2713,7 +2713,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://anr.fr/france-2030/",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "ANR Investissements d'Avenir (France 2030). Grossprojekte, teils rolling. Internationale Kooperation erlaubt."
     },
     {
@@ -2736,7 +2736,7 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.vr.se/english.html",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "Schwedischer Forschungsrat (Norges Forskningsråd via Vetenskapsradet). Postdoc-Stipendium, rolling."
     },
     {
@@ -2764,7 +2764,7 @@
       "rolling": false,
       "status": "zu-pruefen",
       "quelle": "https://www.nhmrc.gov.au/about-us/our-programmes/nhmrc-investigator-program",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "Australischer Nationaler Gesundheits- und Medizinforschungsrat. Investigator Grants; biomedizinisch. Fristen ueber NHMRC-Portal pruefen."
     },
     {
@@ -2789,8 +2789,64 @@
       "rolling": true,
       "status": "zu-pruefen",
       "quelle": "https://www.cnrs.fr/en/international",
-      "standDatum": "2026-09-01",
+      "standDatum": "2026-11-27",
       "hinweis": "CNRS (Centre National de la Recherche Scientifique) – internationale Kooperationsteams und Gastprogramme für etablierte PIs. Rolling/einzelne Calls."
+    },
+    {
+      "id": "eu-horizon-food",
+      "name": "EU Horizon Europe – Ernährung/Landwirtschaft/Bioökonomie (Cluster 6)",
+      "kategorie": "EU",
+      "themen": [
+        "Ernährung",
+        "Landwirtschaft",
+        "Bioökonomie",
+        "Umwelt",
+        "Biodiversität"
+      ],
+      "karriere": [
+        "postdoc",
+        "junior",
+        "prof"
+      ],
+      "rolle": [
+        "lead",
+        "partner"
+      ],
+      "budget_min": null,
+      "budget_max": 15000000,
+      "dauerJahre": 4,
+      "frist": "2027-01-14",
+      "rolling": false,
+      "status": "zu-pruefen",
+      "quelle": "https://ec.europa.eu/info/funding-tenders",
+      "standDatum": "2026-11-27",
+      "hinweis": "Horizon Europe Cluster 6 (Food, Bioeconomy, Natural Resources, Agriculture, Environment). Mehrere Calls 2027: HORIZON-NATURE-2027-01 (Frist 14.01.2027), HORIZON-CL6-2027-01-two-stage (Stage 1: 08.04.2027), HORIZON-CL6-2027-01-CIRCBIO (22.09.2027), HORIZON-CL6-2027-02 (22.09.2027). Internationale Konsortien."
+    },
+    {
+      "id": "erc-plus-2027",
+      "name": "ERC Plus Grant (ERC-2027-PLUS)",
+      "kategorie": "ERC",
+      "themen": [
+        "frei"
+      ],
+      "karriere": [
+        "postdoc",
+        "junior",
+        "prof",
+        "senior"
+      ],
+      "rolle": [
+        "lead"
+      ],
+      "budget_min": null,
+      "budget_max": null,
+      "dauerJahre": 5,
+      "frist": "2027-09-01",
+      "rolling": false,
+      "status": "zu-pruefen",
+      "quelle": "https://erc.europa.eu/apply-grant/erc-plus-grant",
+      "standDatum": "2026-11-27",
+      "hinweis": "ERC Plus Grant 2027 (ERC-2027-PLUS): Teil der Choose-Europe-Initiative. Oeffnung 01.06.2027, Frist 01.09.2027. Fuer herausragende Forschende mit Vision fuer transformative Forschung jenseits bestehender ERC-Programme. Budget 210 Mio. EUR, ca. 30 Grants. Alle Karrierestufen."
     }
   ]
 }
