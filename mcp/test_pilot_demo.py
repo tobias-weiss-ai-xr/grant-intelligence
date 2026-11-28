@@ -75,15 +75,18 @@ def test_generate_pilot_results_with_fristen():
 
 
 def test_main_writes_file(tmp_path, monkeypatch):
-    """main() writes pilot-ergebnisse.md to docs/ via write_text."""
+    """main() writes pilot-ergebnisse.md to docs/ via write_text.
+
+    The write is intercepted so no production file is touched.
+    """
     written = []
-    orig_write = Path.write_text
 
     def fake_write(self, data, *args, **kwargs):
         written.append((str(self), data))
-        return orig_write(self, data, *args, **kwargs)
+        return len(data)  # mimic write_text return value
 
     monkeypatch.setattr(Path, "write_text", fake_write)
     pd.main()
     assert len(written) == 1
+    assert "pilot-ergebnisse.md" in written[0][0]
     assert written[0][1].startswith("# Pilot-Ergebnisse")
