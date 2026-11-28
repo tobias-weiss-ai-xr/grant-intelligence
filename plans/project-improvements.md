@@ -42,10 +42,22 @@
 9. **Add pilot_demo.py tests** → 88% → 100%
 
 ## Acceptance Criteria
-- [ ] `ruff check` → 0 errors
-- [ ] `mypy` → 0 errors
-- [ ] `pytest` → 525+ passed, 0 warnings
-- [ ] Coverage ≥ 95% overall, 100% on all core modules
-- [ ] CI test workflow exists
-- [ ] `mcp>=1.0,<2` pinned
-- [ ] Makefile with test/lint/check/brief targets
+- [x] `ruff check` → 0 errors ✅
+- [x] `mypy` → 0 errors ✅
+- [x] `pytest` → 614 passed, 0 warnings ✅
+- [x] Coverage ≥ 95% overall (99.75%), 100% on all core modules ✅
+- [x] CI test workflow exists (ci-test.yml) ✅
+- [x] `mcp>=1.0,<2` pinned ✅
+- [x] Makefile with test/lint/check/brief/sync targets ✅
+
+## Completed
+
+All items complete. Additional work beyond the original plan:
+- Catalog updated: 25 expired programmes refreshed with 2027 deadlines, 2 new programmes added (eu-horizon-food, erc-plus-2027), total 108→110
+- Dashboard catalog sync check added to CI (ci-test.yml)
+- Catalog lint added to CI quality gate
+- TestCatalogSync tests added to test_e2e.py
+- test_pilot_demo.py: intercepted write_text to avoid production file side-effect
+- match.py: removed duplicate import block (18 ruff + 1 mypy error fix)
+- FakeResponse type annotation fixed (bytes → bytes | str)
+- mypy python_version bumped 3.11 → 3.12
