@@ -11,7 +11,7 @@ ignore = ["E501", "RUF001", "RUF002", "RUF003"]  # Zeilenlänge + deutsche Typog
 "test_*.py" = ["S101"]  # assert in Tests erlaubt
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.12"
 check_untyped_defs = true
 warn_unused_ignores = true
 warn_redundant_casts = true

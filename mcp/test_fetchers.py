@@ -11,7 +11,7 @@ import fetchers
 
 
 class FakeResponse:
-    def __init__(self, status_code: int = 200, content: bytes = b""):
+    def __init__(self, status_code: int = 200, content: bytes | str = b""):
         self.status_code = status_code
         self.content = content
 

@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 """Förder-Radar – Daten-, Matching- und Begründungs-Schicht.
 
 Reine, side-effect-arme Logik ohne MCP-/Web-Abhängigkeit: Katalog laden/speichern,
@@ -19,29 +17,7 @@ Konventionen:
     - Karriere ist ein harter Filter, sofern das Programm Karrierestufen listet.
 """
 
-
-import json
-import logging
-from datetime import date
-from pathlib import Path
-from typing import Any
-
-from grant_types import MatchResult, budget_beschreibung, parse_frist
-
-try:
-    from profile import Profile
-except ImportError:  # pragma: no cover
-    Profile = None  # type: ignore[assignment, misc]
-
-logging.basicConfig(level=logging.INFO)
-log = logging.getLogger(__name__)
-
-CATALOG = Path(__file__).with_name("catalog.json")
-SOURCES = Path(__file__).with_name("sources.json")
-
-# Performance: pfad-basierter in-memory Cache für Catalog-Loads
-_CATALOG_CACHE: dict[str, list[dict[str, Any]]] = {}
-
+from __future__ import annotations
 
 import json
 import logging
