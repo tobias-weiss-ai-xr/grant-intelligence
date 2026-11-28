@@ -1,7 +1,7 @@
 # Förder-Radar – Convenience targets
 # Usage: make <target>  (run from repo root)
 
-.PHONY: test lint check typecheck brief dashboard clean install help fetch digest lint-catalog verify
+.PHONY: test lint check typecheck brief dashboard sync clean install help fetch digest lint-catalog verify
 
 help: ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | \
@@ -35,6 +35,9 @@ verify: ## Source-link audit (HTTP stage; network, slow)
 
 brief: ## Generate a weekly brief for the default profile
 	cd mcp && python3 brief.py --felder Biologie Nachhaltigkeit --karriere postdoc
+
+sync: ## Sync catalog + sources from mcp/ to dashboard/data/
+	bash dashboard/sync-data.sh
 
 dashboard: ## Sync data and start a local dashboard server
 	bash dashboard/sync-data.sh

@@ -521,3 +521,44 @@ class TestStory2026Programmes:
             prog = next((p for p in catalog if p["id"] == pid), None)
             assert prog is not None, f"{pid} missing from catalog"
             assert prog["quelle"] == expected_url, f"{pid}: {prog['quelle']} != {expected_url}"
+
+
+class TestCatalogSync:
+    """Verify mcp/catalog.json and dashboard/data/catalog.json stay in sync."""
+
+    def test_dashboard_catalog_matches_mcp(self):
+        """Dashboard catalog must have the same programme IDs as mcp catalog."""
+        import json
+        from pathlib import Path
+
+        mcp_path = Path(__file__).parent / "catalog.json"
+        dash_path = Path(__file__).parent.parent / "dashboard" / "data" / "catalog.json"
+
+        assert mcp_path.exists(), f"{mcp_path} not found"
+        assert dash_path.exists(), f"{dash_path} not found"
+
+        mcp_doc = json.loads(mcp_path.read_text(encoding="utf-8"))
+        dash_doc = json.loads(dash_path.read_text(encoding="utf-8"))
+
+        mcp_ids = {p["id"] for p in mcp_doc["programme"]}
+        dash_ids = {p["id"] for p in dash_doc["programme"]}
+
+        assert mcp_ids == dash_ids, (
+            f"Catalog drift: only in mcp: {mcp_ids - dash_ids}; "
+            f"only in dashboard: {dash_ids - mcp_ids}"
+        )
+
+    def test_dashboard_catalog_same_count(self):
+        """Dashboard catalog must have the same number of programmes as mcp."""
+        import json
+        from pathlib import Path
+
+        mcp_doc = json.loads((Path(__file__).parent / "catalog.json").read_text(encoding="utf-8"))
+        dash_doc = json.loads(
+            (Path(__file__).parent.parent / "dashboard" / "data" / "catalog.json").read_text(encoding="utf-8")
+        )
+
+        assert len(mcp_doc["programme"]) == len(dash_doc["programme"]), (
+            f"Programme count mismatch: mcp={len(mcp_doc['programme'])}, "
+            f"dashboard={len(dash_doc['programme'])}"
+        )

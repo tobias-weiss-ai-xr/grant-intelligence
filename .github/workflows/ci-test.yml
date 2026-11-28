@@ -46,3 +46,22 @@ jobs:
         run: |
           cd mcp
           pytest --cov=. --cov-report=term-missing --cov-fail-under=95
+
+      - name: Catalog sync check (mcp ↔ dashboard)
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          mcp = json.load(open('mcp/catalog.json'))
+          dash = json.load(open('dashboard/data/catalog.json'))
+          mcp_progs = {p['id'] for p in mcp['programme']}
+          dash_progs = {p['id'] for p in dash['programme']}
+          if mcp_progs != dash_progs:
+              print(f'ERROR: catalog drift — mcp has {len(mcp_progs)} programmes, dashboard has {len(dash_progs)}')
+              print(f'  Only in mcp: {mcp_progs - dash_progs}')
+              print(f'  Only in dashboard: {dash_progs - mcp_progs}')
+              sys.exit(1)
+          print(f'OK: {len(mcp_progs)} programmes in sync')
+          EOF
+
+      - name: Catalog lint
+        run: python mcp/catalog_lint.py --catalog mcp/catalog.json --fail
